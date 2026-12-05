@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" fill="none" role="img" aria-label="PENTECH Official Logo">
-  <!-- NOTE: Replace this vector logo file with the official CI file from pentech.kr without modifying proportions or colors. -->
-  <rect x="2" y="8" width="28" height="28" fill="#D31920"/>
-  <path d="M9 14H19.5C22.5376 14 25 16.4624 25 19.5C25 22.5376 22.5376 25 19.5 25H13.5V30H9V14ZM13.5 17.8V21.2H19.2C20.2493 21.2 21.1 20.3493 21.1 19.3C21.1 18.4716 20.4284 17.8 19.6 17.8H13.5Z" fill="#FFFFFF"/>
-  <text x="40" y="30" fill="#111111" font-family="'Pretendard', 'Noto Sans KR', Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-0.03em">PENTECH</text>
-</svg>
