@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>시공사례 | PENTECH</title>
+  <meta name="description" content="펜테크 실제 시공사례 분류, 공정 반복 영상, 시공 전후 비교 및 상세 정보 확인." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/language.js"></script>
+  <script defer src="js/video.js"></script>
+  <script defer src="js/animation.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/chatbot.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">본문 바로가기</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="PENTECH 홈">
+        <img src="assets/logos/pentech-logo-color.webp" alt="주식회사 펜테크 PENTECH" />
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="about.html" class="header-nav__link" data-i18n="nav.about">회사소개</a>
+        <a href="technology.html" class="header-nav__link" data-i18n="nav.technology">기술공법</a>
+        <a href="projects.html" class="header-nav__link is-active" data-i18n="nav.projects">시공사례</a>
+        <a href="aireka.html" class="header-nav__link header-nav__link--aireka" data-i18n="nav.aireka">AIREKA</a>
+        <a href="news.html" class="header-nav__link" data-i18n="nav.news">소식</a>
+        <a href="contact.html" class="header-nav__link" data-i18n="nav.contact">견적문의</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="site-search-btn" class="header-search-btn" data-i18n-aria="btn.search" aria-label="사이트 검색" title="검색 (/)">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+        <div class="lang-switcher" role="group" aria-label="언어 전환">
+          <button type="button" class="lang-btn is-active" data-lang="ko" aria-pressed="true">KOR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="btn.menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="모바일 메뉴">
+    <nav class="mobile-drawer__nav">
+      <a href="about.html" class="mobile-drawer__link"><span data-i18n="nav.about">회사소개</span><span>→</span></a>
+      <a href="technology.html" class="mobile-drawer__link"><span data-i18n="nav.technology">기술공법</span><span>→</span></a>
+      <a href="projects.html" class="mobile-drawer__link is-active"><span data-i18n="nav.projects">시공사례</span><span>→</span></a>
+      <a href="aireka.html" class="mobile-drawer__link"><span data-i18n="nav.aireka">AIREKA</span><span>→</span></a>
+      <a href="news.html" class="mobile-drawer__link"><span data-i18n="nav.news">소식</span><span>→</span></a>
+      <a href="contact.html" class="mobile-drawer__link"><span data-i18n="nav.contact">견적문의</span><span>→</span></a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <a href="contact.html#quote" class="btn btn--red" data-i18n="btn.quote">견적 문의하기</a>
+    </div>
+  </div>
+
+  <main id="main-content" class="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="nav.projects">시공사례</span>
+        <h1 class="page-hero__title" data-i18n="projpage.hero.title">현장 공정과 결과로 입증하는 시공사례</h1>
+        <p class="section-desc" data-i18n="projpage.hero.desc">카테고리별 시공사례를 분류해 확인하고, 이미지를 클릭하면 공법 상세와 공식 사진 교체 안내를 볼 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="시공사례 공법 필터">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="projpage.filter.all">전체 시공사례</button>
+          <button type="button" class="filter-btn" data-filter="roof" aria-pressed="false" data-i18n="projpage.filter.roof">지붕 방수</button>
+          <button type="button" class="filter-btn" data-filter="wall" aria-pressed="false" data-i18n="projpage.filter.wall">외벽 보수</button>
+          <button type="button" class="filter-btn" data-filter="floor" aria-pressed="false" data-i18n="projpage.filter.floor">바닥 시공</button>
+        </div>
+
+        <div class="projects-cards">
+          <article class="media-card project-item" style="cursor:default;"
+            data-category="wall"
+            data-title-ko="아파트 외벽 재도장·방수 및 코스모코스 ALC 외벽 현장"
+            data-title-en="Residential Facade & Incheon Industrial ALC Wall"
+            data-method-ko="월터가드 · AIREKA 외벽 보수·검증"
+            data-method-en="Wallter Guard & AIREKA Inspection"
+            data-scope-ko="공동주택 외벽 및 산업시설 ALC 외벽"
+            data-scope-en="Multi-family Residential & Industrial Facades"
+            data-desc-ko="아파트 외벽 재도장(AIREKA 적용)과 인천 코스모코스 공장 ALC 외벽에 월터가드 방수 공법을 적용해 균열과 누수를 해결한 실제 현장입니다. (옥상남TV 아카이브)"
+            data-desc-en="Verified Wallter Guard exterior waterproofing and AIREKA inspection across residential complexes and Incheon industrial ALC facilities.">
+            <div class="media-frame media-frame--16x9">
+              <iframe
+                class="yt-embed-iframe"
+                src="https://www.youtube.com/embed/imZ711XMkdk?rel=0&modestbranding=1"
+                title="아파트 외벽 재도장 및 에어레카 검증 현장 — 옥상남TV"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="media-card__body">
+              <span class="media-card__meta" data-i18n="projects.p1.meta">외벽 보수 · 월터가드 · AIREKA</span>
+              <h2 class="media-card__title" data-i18n="projects.p1.title">아파트 외벽 재도장·방수 및 코스모코스 ALC 외벽 현장</h2>
+              <p class="media-card__desc" data-i18n="projects.p1.desc">아파트 외벽 재도장 및 인천 코스모코스 공장 ALC 외벽에 월터가드 방수 공법을 적용한 사례입니다.</p>
+              <button type="button" class="media-card__cta project-detail-trigger" style="align-self:flex-start;">
+                <span data-i18n="btn.detail">자세히 보기</span><span class="media-card__cta-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="media-card project-item" style="cursor:default;"
+            data-category="roof"
+            data-title-ko="부산 LG 메트로시티·해드림 APT 루프가드 방수 현장"
+            data-title-en="Busan LG Metro City & Haedream APT Roof Guard"
+            data-method-ko="루프가드 (탄성복합방수공법)"
+            data-method-en="Roof Guard (Elastic Composite System)"
+            data-scope-ko="공동주택 옥상 및 지붕 슬래브"
+            data-scope-en="Apartment Complex Roofs & Slabs"
+            data-desc-ko="부산 용호동 LG 메트로시티 아파트와 인천도시공사 해드림 아파트 옥상에 루프가드 복합 방수 시스템을 적용해 내구성과 디자인을 개선한 사례입니다."
+            data-desc-en="Applied Roof Guard composite waterproofing across Busan LG Metro City and Haedream Apartment roofs.">
+            <div class="media-frame media-frame--16x9">
+              <iframe
+                class="yt-embed-iframe"
+                src="https://www.youtube.com/embed/j6b-X1LgCdY?rel=0&modestbranding=1"
+                title="부산 용호동 LG 메트로시티 아파트 루프가드 방수 — 옥상남TV"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="media-card__body">
+              <span class="media-card__meta" data-i18n="projects.p2.meta">지붕·옥상 · 루프가드</span>
+              <h2 class="media-card__title" data-i18n="projects.p2.title">부산 LG 메트로시티·해드림 APT 루프가드 방수 현장</h2>
+              <p class="media-card__desc" data-i18n="projects.p2.desc">공동주택 옥상 슬래브 및 지붕에 고탄성 루프가드 복합 방수 공법을 적용한 대표 현장입니다.</p>
+              <button type="button" class="media-card__cta project-detail-trigger" style="align-self:flex-start;">
+                <span data-i18n="btn.detail">자세히 보기</span><span class="media-card__cta-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="media-card project-item" style="cursor:default;"
+            data-category="roof"
+            data-title-ko="국내 학교·돔 지붕 및 필리핀·베트남 해외 방수 프로젝트"
+            data-title-en="Schools, Dome Roofs & Overseas Projects"
+            data-method-ko="루프가드 · 월터가드"
+            data-method-en="Roof Guard & Wallter Guard"
+            data-scope-ko="특수 돔 지붕, 교회·학교 및 해외 현장"
+            data-scope-en="Dome Roofs, Schools & Southeast Asia Sites"
+            data-desc-ko="실리콘 보수로 해결되지 않던 특수 돔 지붕 누수 현장과 필리핀·베트남 등 해외 건축물 방수·외벽 보수 프로젝트를 수행했습니다."
+            data-desc-en="Resolved dome roof leaks and delivered roof and facade waterproofing in the Philippines and Vietnam.">
+            <div class="media-frame media-frame--16x9">
+              <iframe
+                class="yt-embed-iframe"
+                src="https://www.youtube.com/embed/H3bzUEYA1jo?rel=0&modestbranding=1"
+                title="필리핀 해외 방수 프로젝트 — 옥상남TV"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="media-card__body">
+              <span class="media-card__meta" data-i18n="projects.p3.meta">바닥·해외 시공 · 폴리우레아·루프가드</span>
+              <h2 class="media-card__title" data-i18n="projects.p3.title">지하주차장 폴리우레아 및 필리핀·베트남 해외 방수</h2>
+              <p class="media-card__desc" data-i18n="projects.p3.desc">지하주차장 바닥 폴리우레아 시공과 필리핀·베트남 등 해외 방수 프로젝트를 수행했습니다.</p>
+              <button type="button" class="media-card__cta project-detail-trigger" style="align-self:flex-start;">
+                <span data-i18n="btn.detail">자세히 보기</span><span class="media-card__cta-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="media-card project-item" style="cursor:default;"
+            data-category="floor"
+            data-title-ko="공동주택·학교 지하주차장 폴리우레아 및 안전 포장"
+            data-title-en="Underground Parking Polyurea & Ramp Safety Coating"
+            data-method-ko="펜터가드 · 로드가드 · 폴리우레아"
+            data-method-en="Pentagard, Road Guard & Polyurea"
+            data-scope-ko="지하주차장 바닥 및 출입구 경사로"
+            data-scope-en="Underground Parking & Ramps"
+            data-desc-ko="차량 통행이 잦은 지하주차장 바닥의 내마모성 강화(펜터가드·폴리우레아) 및 경사로 미끄럼 방지(로드가드) 시공 사례입니다."
+            data-desc-en="Applied heavy-duty underground slab protection (Pentagard / Polyurea) and ramp anti-slip paving (Road Guard).">
+            <div class="media-frame media-frame--16x9">
+              <iframe
+                class="yt-embed-iframe"
+                src="https://www.youtube.com/embed/g-7b6QnDlRQ?rel=0&modestbranding=1"
+                title="지하주차장 바닥 폴리우레아 시공 — 옥상남TV"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="media-card__body">
+              <span class="media-card__meta" data-i18n="tech.floor.meta">PENTAGARD · ROAD GUARD</span>
+              <h2 class="media-card__title" data-i18n="tech.floor.title">바닥 시공 (펜터가드·로드가드)</h2>
+              <p class="media-card__desc" data-i18n="tech.floor.desc">지하주차장 중하중 바닥 보호 및 미끄럼 사고 예방을 위한 고강도 포장 솔루션입니다.</p>
+              <button type="button" class="media-card__cta project-detail-trigger" style="align-self:flex-start;">
+                <span data-i18n="btn.detail">자세히 보기</span><span class="media-card__cta-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="section section--gray">
+      <div class="container">
+        <div id="process-loop" class="projects-showcase">
+          <div class="reveal">
+            <div class="media-frame media-frame--16x9">
+              <iframe
+                class="yt-embed-iframe"
+                src="https://www.youtube.com/embed/D3QtLHcFpRU?rel=0&modestbranding=1"
+                title="누수해결 솔루션의 핵심단계는 함침입니다 — 옥상남TV"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="media-card__body">
+              <h2 class="media-card__title" data-i18n="projects.loop.title">실제 시공 공정 반복 영상</h2>
+              <p class="media-card__desc" data-i18n="projects.loop.desc">지붕 시트 함침, 외벽 균열 보수, 바닥 도장 공정을 5~8초 단위 무음 반복 MP4로 구성합니다.</p>
+            </div>
+          </div>
+
+          <div class="before-after-box reveal">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:20px; flex-wrap:wrap;">
+                <h2 style="font-size:1.25rem; font-weight:700;" data-i18n="projects.ba.title">시공 전후 비교 확인</h2>
+                <div class="ba-tabs" role="tablist" aria-label="시공 전후 비교 전환">
+                  <button type="button" class="ba-tab is-active" data-ba="before" role="tab" aria-selected="true" data-i18n="projects.ba.before">시공 전</button>
+                  <button type="button" class="ba-tab" data-ba="after" role="tab" aria-selected="false" data-i18n="projects.ba.after">시공 후</button>
+                </div>
+              </div>
+              <div class="static-frame static-frame--16x10">
+                <img
+                  id="ba-preview-img"
+                  class="media-frame__asset--static"
+                  src="https://i.ytimg.com/vi/BHksA9_MBwo/hqdefault.jpg"
+                  data-before-src="https://i.ytimg.com/vi/BHksA9_MBwo/hqdefault.jpg"
+                  data-after-src="https://i.ytimg.com/vi/PEEoz_IlVbM/hqdefault.jpg"
+                  alt="월터가드 외벽 방수 시공 전후 비교"
+                  referrerpolicy="no-referrer"
+                />
+                <span id="ba-state-badge" class="media-overlay-label" data-i18n="projects.ba.before">시공 전</span>
+              </div>
+            </div>
+            <p id="ba-status-desc" style="font-size:0.9375rem; color:#666666;" data-i18n="projects.ba.beforeDesc">월터가드 적벽돌·외벽 방수 시공 전 노후 및 누수 상태 (옥상남TV 현장 기록)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modal-project-title" style="font-size:1.5rem; font-weight:700;"></h2>
+        <button type="button" id="modal-close-btn" class="modal-close" data-i18n-aria="btn.close" aria-label="닫기">×</button>
+      </div>
+      <table class="data-table" style="margin-bottom:24px;">
+        <tbody>
+          <tr>
+            <th data-i18n="projpage.modal.method">적용 공법</th>
+            <td id="modal-project-method"></td>
+          </tr>
+          <tr>
+            <th data-i18n="projpage.modal.scope">시공 부위</th>
+            <td id="modal-project-scope"></td>
+          </tr>
+        </tbody>
+      </table>
+      <p id="modal-project-desc" style="font-size:1rem; line-height:1.7; margin-bottom:24px;"></p>
+      <div class="demo-notice" style="margin-bottom:0;">
+        <strong data-i18n="projpage.modal.note">자료 확인 안내</strong>
+        <p style="margin-top:6px; font-size:0.875rem; color:#666666;" data-i18n="projpage.modal.noteBody">본 사례는 펜테크 공식 홈페이지 및 보도자료에서 확인된 실제 적용 현장입니다. 현장별 상세 준공 사진은 assets/images/projects/ 폴더에 공식 사진을 추가하여 교체하십시오.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <nav class="sitemap-grid" aria-label="전체 사이트맵">
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.about">회사소개</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="about.html#overview" class="sitemap-col__link" data-i18n="footer.about.1">기업소개</a></li>
+            <li><a href="about.html#history" class="sitemap-col__link" data-i18n="footer.about.2">기업 연혁</a></li>
+            <li><a href="about.html#vision" class="sitemap-col__link" data-i18n="footer.about.3">기업 비전</a></li>
+            <li><a href="about.html#patents" class="sitemap-col__link" data-i18n="footer.about.4">특허 및 인증</a></li>
+            <li><a href="about.html#location" class="sitemap-col__link" data-i18n="footer.about.5">오시는 길</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.tech">기술공법</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="technology.html#roof" class="sitemap-col__link" data-i18n="footer.tech.1">지붕 방수</a></li>
+            <li><a href="technology.html#wall" class="sitemap-col__link" data-i18n="footer.tech.2">외벽 보수</a></li>
+            <li><a href="technology.html#floor" class="sitemap-col__link" data-i18n="footer.tech.3">바닥 시공</a></li>
+            <li><a href="technology.html#roof-guard" class="sitemap-col__link" data-i18n="footer.tech.4">루프가드</a></li>
+            <li><a href="technology.html#wallter-guard" class="sitemap-col__link" data-i18n="footer.tech.5">월터가드</a></li>
+            <li><a href="technology.html#pentagard" class="sitemap-col__link" data-i18n="footer.tech.6">펜터가드</a></li>
+            <li><a href="technology.html#road-guard" class="sitemap-col__link" data-i18n="footer.tech.7">로드가드</a></li>
+            <li><a href="technology.html#polyurea" class="sitemap-col__link" data-i18n="footer.tech.8">폴리우레아</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.projects">시공사례</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="projects.html?category=all" class="sitemap-col__link" data-i18n="footer.projects.1">전체 시공사례</a></li>
+            <li><a href="projects.html?category=roof" class="sitemap-col__link" data-i18n="footer.projects.2">지붕 시공사례</a></li>
+            <li><a href="projects.html?category=wall" class="sitemap-col__link" data-i18n="footer.projects.3">외벽 시공사례</a></li>
+            <li><a href="projects.html?category=floor" class="sitemap-col__link" data-i18n="footer.projects.4">바닥 시공사례</a></li>
+            <li><a href="projects.html#comparison" class="sitemap-col__link" data-i18n="footer.projects.5">시공 전후 비교</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.aireka">AIREKA</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="aireka.html#intro" class="sitemap-col__link" data-i18n="footer.aireka.1">AIREKA 소개</a></li>
+            <li><a href="aireka.html#drone" class="sitemap-col__link" data-i18n="footer.aireka.2">드론 검사 기술</a></li>
+            <li><a href="aireka.html#ai-inspection" class="sitemap-col__link" data-i18n="footer.aireka.3">AI 외벽 균열 검사</a></li>
+            <li><a href="aireka.html#video" class="sitemap-col__link" data-i18n="footer.aireka.4">관련 공식 영상</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.support">고객지원</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="contact.html#quote" class="sitemap-col__link" data-i18n="footer.support.1">견적 문의</a></li>
+            <li><a href="contact.html#consultation" class="sitemap-col__link" data-i18n="footer.support.2">상담 문의</a></li>
+            <li><a href="contact.html#faq" class="sitemap-col__link" data-i18n="footer.support.3">자주 묻는 질문</a></li>
+            <li><a href="contact.html#partner" class="sitemap-col__link" data-i18n="footer.support.4">협력업체 안내</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.media">미디어</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="news.html#press-news" class="sitemap-col__link" data-i18n="footer.media.1">기업 소식</a></li>
+            <li><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener noreferrer" class="sitemap-col__link" data-i18n="footer.media.blog">네이버 블로그</a></li>
+            <li><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener noreferrer" class="sitemap-col__link" data-i18n="footer.media.2">옥상남TV</a></li>
+            <li><a href="aireka.html#video" class="sitemap-col__link" data-i18n="footer.media.3">공식 영상</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <div class="footer-info">
+          <div class="footer-logo"><img src="assets/logos/pentech-logo-color.webp" alt="주식회사 펜테크 PENTECH" /></div>
+          <p class="footer-info__strong" data-i18n="footer.company.name">주식회사 펜테크 (PENTECH Co., Ltd.)</p>
+          <p data-i18n="footer.company.hq">본사 및 기업부설연구소: 인천광역시 서구 보도진로73번길 10 (가좌동)</p>
+          <p data-i18n="footer.company.factory">제2공장: 인천광역시 서구 백범로810번길 27-1</p>
+          <p data-i18n="footer.company.tel">대표 고객문의: 1599-7041 | 공식 홈페이지: https://pentech.kr</p>
+          <p style="margin-top:8px; font-size:0.8125rem; color:#888888;" data-i18n="footer.copy">© PENTECH Co., Ltd. 본 페이지는 펜테크 공식 자료를 바탕으로 제작된 기업 홈페이지 리디자인 프로젝트입니다.</p>
+        </div>
+        <a href="contact.html#quote" class="btn btn--primary" data-i18n="btn.quote">견적 문의하기</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" data-i18n-aria="btn.top" aria-label="상단으로 이동">↑</button>
+</body>
+</html>

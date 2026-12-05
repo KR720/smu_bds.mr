@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIREKA | PENTECH 드론·AI 외벽 균열 검사 시스템</title>
+  <meta name="description" content="AIREKA — 건물을 바라보는 새로운 시선. 드론과 AI를 활용한 펜테크의 건축물 외벽 균열 정밀 진단 플랫폼." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/language.js"></script>
+  <script defer src="js/video.js"></script>
+  <script defer src="js/animation.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/chatbot.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">본문 바로가기</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="PENTECH 홈">
+        <img src="assets/logos/pentech-logo-color.webp" alt="주식회사 펜테크 PENTECH" />
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="about.html" class="header-nav__link" data-i18n="nav.about">회사소개</a>
+        <a href="technology.html" class="header-nav__link" data-i18n="nav.technology">기술공법</a>
+        <a href="projects.html" class="header-nav__link" data-i18n="nav.projects">시공사례</a>
+        <a href="aireka.html" class="header-nav__link header-nav__link--aireka is-active" data-i18n="nav.aireka">AIREKA</a>
+        <a href="news.html" class="header-nav__link" data-i18n="nav.news">소식</a>
+        <a href="contact.html" class="header-nav__link" data-i18n="nav.contact">견적문의</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="site-search-btn" class="header-search-btn" data-i18n-aria="btn.search" aria-label="사이트 검색" title="검색 (/)">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+        <div class="lang-switcher" role="group" aria-label="언어 전환">
+          <button type="button" class="lang-btn is-active" data-lang="ko" aria-pressed="true">KOR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="btn.menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="모바일 메뉴">
+    <nav class="mobile-drawer__nav">
+      <a href="about.html" class="mobile-drawer__link"><span data-i18n="nav.about">회사소개</span><span>→</span></a>
+      <a href="technology.html" class="mobile-drawer__link"><span data-i18n="nav.technology">기술공법</span><span>→</span></a>
+      <a href="projects.html" class="mobile-drawer__link"><span data-i18n="nav.projects">시공사례</span><span>→</span></a>
+      <a href="aireka.html" class="mobile-drawer__link is-active"><span data-i18n="nav.aireka">AIREKA</span><span>→</span></a>
+      <a href="news.html" class="mobile-drawer__link"><span data-i18n="nav.news">소식</span><span>→</span></a>
+      <a href="contact.html" class="mobile-drawer__link"><span data-i18n="nav.contact">견적문의</span><span>→</span></a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <a href="contact.html#quote" class="btn btn--red" data-i18n="btn.quote">견적 문의하기</a>
+    </div>
+  </div>
+
+  <main id="main-content" class="main-content">
+    <section id="intro" class="page-hero page-hero--aireka">
+      <div class="container">
+        <div class="aireka-hero-grid">
+          <div class="aireka-hero-text">
+            <p class="aireka-wordmark">AIR<span class="aireka-wordmark__accent">E</span>KA</p>
+            <p class="aireka-pillars" data-i18n="aireka.pillars">DRONE · AI · INSPECTION</p>
+            <h1 class="page-hero__title" data-i18n="airekapage.hero.title">건물을 바라보는 새로운 시선, AIREKA</h1>
+            <p class="section-desc" data-i18n="airekapage.hero.desc">드론과 인공지능(AI) 기술을 결합하여 아파트 및 고층 건축물의 외벽 균열과 누수 위험 요소를 객관적 데이터로 진단하는 외벽 유지관리 플랫폼입니다.</p>
+          </div>
+          <div class="aireka-hero-visual">
+            <img
+              class="aireka-hero-visual__img"
+              src="assets/images/aireka-hero-drone.webp"
+              alt="AIREKA 외벽 정밀 촬영 드론"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-subnav" aria-label="AIREKA 세부 메뉴">
+      <div class="page-subnav__inner">
+        <a href="#intro" class="page-subnav__link" data-i18n="footer.aireka.1">AIREKA 소개</a>
+        <a href="#drone" class="page-subnav__link" data-i18n="footer.aireka.2">드론 검사 기술</a>
+        <a href="#ai-inspection" class="page-subnav__link" data-i18n="footer.aireka.3">AI 외벽 균열 검사</a>
+        <a href="#video" class="page-subnav__link" data-i18n="footer.aireka.4">관련 공식 영상</a>
+      </div>
+    </nav>
+
+    <section id="drone" class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="reveal">
+            <span class="eyebrow eyebrow--red">DRONE TECHNOLOGY</span>
+            <h2 class="section-title" data-i18n="airekapage.drone.title">01. 초고해상도 드론 촬영 기술</h2>
+            <p class="section-desc" data-i18n="airekapage.drone.desc">1억 화소 이상의 고성능 드론을 활용해 로프 작업이나 육안으로 확인하기 어려운 고층 외벽의 미세 균열을 안전하고 빠짐없이 촬영합니다.</p>
+          </div>
+          <div class="media-frame media-frame--16x9 reveal">
+            <iframe
+              class="yt-embed-iframe"
+              src="https://www.youtube.com/embed/9_C5nbqkTNU?rel=0&modestbranding=1"
+              title="AI가 외벽 균열을 찾는다 드론·AI 건물점검 에어레카 현장 공개 — 옥상남TV"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai-inspection" class="section section--gray">
+      <div class="container">
+        <div class="split-grid">
+          <div class="media-frame media-frame--16x9 reveal">
+            <iframe
+              class="yt-embed-iframe"
+              src="https://www.youtube.com/embed/yQv8ZPTRsV4?rel=0&modestbranding=1"
+              title="균열 보수 퍼티 후 왜 드론을 띄웠을까? — 옥상남TV"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow eyebrow--red">AI &amp; 3D VISUALIZATION</span>
+            <h2 class="section-title" data-i18n="airekapage.ai.title">02. AI 외벽 균열 분석 및 3D 모델링</h2>
+            <p class="section-desc" style="margin-bottom:28px;" data-i18n="airekapage.ai.desc">AI가 촬영 이미지에서 균열의 위치, 폭, 길이를 자동 판독해 좌표 기반 데이터로 산출합니다. 건물을 3차원(3D) 모델로 시각화하여 동·층·세대별 외벽 상태를 누구나 직관적으로 확인할 수 있으며, 창문 등 사생활 보호 영역은 AI가 자동 가림 처리합니다.</p>
+            <h3 style="font-size:1.125rem; font-weight:700; margin-bottom:8px;" data-i18n="airekapage.verify.title">03. 시공 전·중·후 원스톱 검증 관리</h3>
+            <p class="section-desc" data-i18n="airekapage.verify.desc">균열 보수 전, 퍼티 보수 후, 최종 마감 후 단계별 상태를 기록하고 비교하여 실제 보수 이행 여부를 객관적으로 검증합니다.</p>
+          </div>
+        </div>
+
+        <div id="patents" class="demo-notice reveal" style="margin-top:56px; background:#FFFFFF;">
+          <strong data-i18n="airekapage.patent.title">AIREKA 관련 핵심 특허 3건</strong>
+          <p style="margin-top:8px; color:#666666;" data-i18n="airekapage.patent.list">건축물 외관 검사 시스템 · 프라이버시 보존형 AI 기반 건축물 외벽 결함 분석 시스템 · 결함 인지형 건축물 외벽 3차원 모델링 시스템 (공동 확보)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__text">
+            <span class="eyebrow" data-i18n="footer.aireka.4">관련 공식 영상</span>
+            <h2 class="section-title" data-i18n="media.tv.title">옥상을 지켜주는 남자, 현장 실무 영상 아카이브</h2>
+            <p class="section-desc" data-i18n="media.tv.desc">김진수 대표가 직접 전국 아파트·학교 방수 현장의 원인과 해결 과정을 투명하게 전달합니다.</p>
+          </div>
+          <a href="contact.html#quote" class="btn btn--red" data-i18n="btn.quote">견적 문의하기</a>
+        </div>
+
+        <div class="media-frame media-frame--16x9 reveal">
+          <iframe
+            class="yt-embed-iframe"
+            src="https://www.youtube.com/embed/TdErX2krWJ4?rel=0&modestbranding=1"
+            title="외벽 균열·재도장, AI가 어디까지 확인할까｜AIREKA 출범식 — 옥상남TV"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <nav class="sitemap-grid" aria-label="전체 사이트맵">
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.about">회사소개</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="about.html#overview" class="sitemap-col__link" data-i18n="footer.about.1">기업소개</a></li>
+            <li><a href="about.html#history" class="sitemap-col__link" data-i18n="footer.about.2">기업 연혁</a></li>
+            <li><a href="about.html#vision" class="sitemap-col__link" data-i18n="footer.about.3">기업 비전</a></li>
+            <li><a href="about.html#patents" class="sitemap-col__link" data-i18n="footer.about.4">특허 및 인증</a></li>
+            <li><a href="about.html#location" class="sitemap-col__link" data-i18n="footer.about.5">오시는 길</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.tech">기술공법</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="technology.html#roof" class="sitemap-col__link" data-i18n="footer.tech.1">지붕 방수</a></li>
+            <li><a href="technology.html#wall" class="sitemap-col__link" data-i18n="footer.tech.2">외벽 보수</a></li>
+            <li><a href="technology.html#floor" class="sitemap-col__link" data-i18n="footer.tech.3">바닥 시공</a></li>
+            <li><a href="technology.html#roof-guard" class="sitemap-col__link" data-i18n="footer.tech.4">루프가드</a></li>
+            <li><a href="technology.html#wallter-guard" class="sitemap-col__link" data-i18n="footer.tech.5">월터가드</a></li>
+            <li><a href="technology.html#pentagard" class="sitemap-col__link" data-i18n="footer.tech.6">펜터가드</a></li>
+            <li><a href="technology.html#road-guard" class="sitemap-col__link" data-i18n="footer.tech.7">로드가드</a></li>
+            <li><a href="technology.html#polyurea" class="sitemap-col__link" data-i18n="footer.tech.8">폴리우레아</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.projects">시공사례</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="projects.html?category=all" class="sitemap-col__link" data-i18n="footer.projects.1">전체 시공사례</a></li>
+            <li><a href="projects.html?category=roof" class="sitemap-col__link" data-i18n="footer.projects.2">지붕 시공사례</a></li>
+            <li><a href="projects.html?category=wall" class="sitemap-col__link" data-i18n="footer.projects.3">외벽 시공사례</a></li>
+            <li><a href="projects.html?category=floor" class="sitemap-col__link" data-i18n="footer.projects.4">바닥 시공사례</a></li>
+            <li><a href="projects.html#comparison" class="sitemap-col__link" data-i18n="footer.projects.5">시공 전후 비교</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.aireka">AIREKA</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="aireka.html#intro" class="sitemap-col__link" data-i18n="footer.aireka.1">AIREKA 소개</a></li>
+            <li><a href="aireka.html#drone" class="sitemap-col__link" data-i18n="footer.aireka.2">드론 검사 기술</a></li>
+            <li><a href="aireka.html#ai-inspection" class="sitemap-col__link" data-i18n="footer.aireka.3">AI 외벽 균열 검사</a></li>
+            <li><a href="aireka.html#video" class="sitemap-col__link" data-i18n="footer.aireka.4">관련 공식 영상</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.support">고객지원</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="contact.html#quote" class="sitemap-col__link" data-i18n="footer.support.1">견적 문의</a></li>
+            <li><a href="contact.html#consultation" class="sitemap-col__link" data-i18n="footer.support.2">상담 문의</a></li>
+            <li><a href="contact.html#faq" class="sitemap-col__link" data-i18n="footer.support.3">자주 묻는 질문</a></li>
+            <li><a href="contact.html#partner" class="sitemap-col__link" data-i18n="footer.support.4">협력업체 안내</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.media">미디어</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="news.html#press-news" class="sitemap-col__link" data-i18n="footer.media.1">기업 소식</a></li>
+            <li><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener noreferrer" class="sitemap-col__link" data-i18n="footer.media.blog">네이버 블로그</a></li>
+            <li><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener noreferrer" class="sitemap-col__link" data-i18n="footer.media.2">옥상남TV</a></li>
+            <li><a href="aireka.html#video" class="sitemap-col__link" data-i18n="footer.media.3">공식 영상</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <div class="footer-info">
+          <div class="footer-logo"><img src="assets/logos/pentech-logo-color.webp" alt="주식회사 펜테크 PENTECH" /></div>
+          <p class="footer-info__strong" data-i18n="footer.company.name">주식회사 펜테크 (PENTECH Co., Ltd.)</p>
+          <p data-i18n="footer.company.hq">본사 및 기업부설연구소: 인천광역시 서구 보도진로73번길 10 (가좌동)</p>
+          <p data-i18n="footer.company.factory">제2공장: 인천광역시 서구 백범로810번길 27-1</p>
+          <p data-i18n="footer.company.tel">대표 고객문의: 1599-7041 | 공식 홈페이지: https://pentech.kr</p>
+          <p style="margin-top:8px; font-size:0.8125rem; color:#888888;" data-i18n="footer.copy">© PENTECH Co., Ltd. 본 페이지는 펜테크 공식 자료를 바탕으로 제작된 기업 홈페이지 리디자인 프로젝트입니다.</p>
+        </div>
+        <a href="contact.html#quote" class="btn btn--primary" data-i18n="btn.quote">견적 문의하기</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" data-i18n-aria="btn.top" aria-label="상단으로 이동">↑</button>
+</body>
+</html>
