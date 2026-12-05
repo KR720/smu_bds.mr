@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>견적문의 | PENTECH</title>
+  <meta name="description" content="펜테크 견적 문의(시연용), 기술 상담 안내, 자주 묻는 질문, 협력업체 안내." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/language.js"></script>
+  <script defer src="js/animation.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/partners.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/chatbot.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">본문 바로가기</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="PENTECH 홈">
+        <img src="assets/logos/pentech-logo-color.webp" alt="주식회사 펜테크 PENTECH" />
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="about.html" class="header-nav__link" data-i18n="nav.about">회사소개</a>
+        <a href="technology.html" class="header-nav__link" data-i18n="nav.technology">기술공법</a>
+        <a href="projects.html" class="header-nav__link" data-i18n="nav.projects">시공사례</a>
+        <a href="aireka.html" class="header-nav__link header-nav__link--aireka" data-i18n="nav.aireka">AIREKA</a>
+        <a href="news.html" class="header-nav__link" data-i18n="nav.news">소식</a>
+        <a href="contact.html" class="header-nav__link is-active" data-i18n="nav.contact">견적문의</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="site-search-btn" class="header-search-btn" data-i18n-aria="btn.search" aria-label="사이트 검색" title="검색 (/)">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+        <div class="lang-switcher" role="group" aria-label="언어 전환">
+          <button type="button" class="lang-btn is-active" data-lang="ko" aria-pressed="true">KOR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="btn.menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="모바일 메뉴">
+    <nav class="mobile-drawer__nav">
+      <a href="about.html" class="mobile-drawer__link"><span data-i18n="nav.about">회사소개</span><span>→</span></a>
+      <a href="technology.html" class="mobile-drawer__link"><span data-i18n="nav.technology">기술공법</span><span>→</span></a>
+      <a href="projects.html" class="mobile-drawer__link"><span data-i18n="nav.projects">시공사례</span><span>→</span></a>
+      <a href="aireka.html" class="mobile-drawer__link"><span data-i18n="nav.aireka">AIREKA</span><span>→</span></a>
+      <a href="news.html" class="mobile-drawer__link"><span data-i18n="nav.news">소식</span><span>→</span></a>
+      <a href="contact.html" class="mobile-drawer__link is-active"><span data-i18n="nav.contact">견적문의</span><span>→</span></a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <a href="contact.html#quote" class="btn btn--red" data-i18n="btn.quote">견적 문의하기</a>
+    </div>
+  </div>
+
+  <main id="main-content" class="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--red" data-i18n="nav.contact">견적문의</span>
+        <h1 class="page-hero__title" data-i18n="contactpage.hero.title">견적 및 기술 상담 문의</h1>
+        <p class="section-desc" data-i18n="contactpage.hero.desc">방수·외벽 보수·바닥 시공 및 AIREKA 드론 진단 관련 문의를 남겨주시면 담당 절차에 따라 안내해 드립니다.</p>
+      </div>
+    </section>
+
+    <nav class="page-subnav" aria-label="고객지원 세부 메뉴">
+      <div class="page-subnav__inner">
+        <a href="#quote" class="page-subnav__link" data-i18n="footer.support.1">견적 문의</a>
+        <a href="#consultation" class="page-subnav__link" data-i18n="footer.support.2">상담 문의</a>
+        <a href="#faq" class="page-subnav__link" data-i18n="footer.support.3">자주 묻는 질문</a>
+        <a href="#partner" class="page-subnav__link" data-i18n="footer.support.4">협력업체 안내</a>
+      </div>
+    </nav>
+
+    <section id="quote" class="section">
+      <div class="container">
+        <div class="form-layout">
+          <div class="reveal">
+            <div class="demo-notice" data-i18n="contactpage.demo">시연용 안내: 본 견적 문의 양식은 학술/포트폴리오 시연용으로 제작되었으며, 입력된 정보는 외부 서버로 전송되거나 저장되지 않습니다.</div>
+
+            <form id="quote-demo-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="field-name" class="form-label">
+                    <span data-i18n="contactpage.form.name">성함 / 담당자명</span><span class="form-label__req">*</span>
+                  </label>
+                  <input id="field-name" type="text" class="form-input" required />
+                  <span id="err-name" class="form-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="field-phone" class="form-label">
+                    <span data-i18n="contactpage.form.phone">연락처</span><span class="form-label__req">*</span>
+                  </label>
+                  <input id="field-phone" type="tel" class="form-input" placeholder="010-0000-0000" required />
+                  <span id="err-phone" class="form-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="field-org" class="form-label">
+                    <span data-i18n="contactpage.form.org">아파트 단지명 / 건물명</span><span class="form-label__req">*</span>
+                  </label>
+                  <input id="field-org" type="text" class="form-input" required />
+                  <span id="err-org" class="form-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="field-service" class="form-label">
+                    <span data-i18n="contactpage.form.service">문의 분야</span><span class="form-label__req">*</span>
+                  </label>
+                  <select id="field-service" class="form-select" required>
+                    <option value="">-- 선택 / Select --</option>
+                    <option value="roof">지붕 방수 (루프가드 / Roof Guard)</option>
+                    <option value="wall">외벽 보수 (월터가드 / Wallter Guard)</option>
+                    <option value="floor">바닥 시공 (펜터가드·로드가드)</option>
+                    <option value="aireka">AIREKA 드론·AI 외벽 진단</option>
+                    <option value="polyurea">친환경 폴리우레아 (Polyurea)</option>
+                  </select>
+                  <span id="err-service" class="form-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="field-message" class="form-label">
+                    <span data-i18n="contactpage.form.message">문의 내용</span><span class="form-label__req">*</span>
+                  </label>
+                  <textarea id="field-message" rows="5" class="form-textarea" required></textarea>
+                  <span id="err-message" class="form-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div style="margin-top:24px;">
+                <button type="submit" class="btn btn--red" data-i18n="contactpage.form.submit">입력 내용 검증 및 시연 접수</button>
+              </div>
+            </form>
+
+            <div id="form-success-box" class="form-success" tabindex="-1" role="status">
+              <h3 style="font-size:1.125rem; font-weight:700; margin-bottom:8px;" data-i18n="contactpage.form.successTitle">시연용 견적 문의 입력 검증이 완료되었습니다.</h3>
+              <p style="font-size:0.9375rem; color:#666666;" data-i18n="contactpage.form.successDesc">실제 개인정보 수집 및 서버 전송은 이루어지지 않으며, 실제 상담이 필요하신 경우 대표번호 1599-7041로 연락해 주십시오.</p>
+            </div>
+          </div>
+
+          <aside id="consultation" class="reveal">
+            <div style="border:1px solid #E5E5E5; padding:32px; background:#F5F5F5;">
+              <span class="eyebrow" data-i18n="footer.support.2">상담 문의</span>
+              <h2 style="font-size:1.75rem; font-weight:700; margin-bottom:12px;" class="tabular-nums">1599-7041</h2>
+              <p style="font-size:0.9375rem; color:#666666; margin-bottom:24px;" data-i18n="contact.desc">대표번호 1599-7041 또는 온라인 견적 문의를 통해 건물 유형과 현장에 맞는 전문 상담을 안내받으실 수 있습니다.</p>
+              <table class="data-table">
+                <tbody>
+                  <tr>
+                    <th data-i18n="about.location.hq">본사 및 기업부설연구소</th>
+                    <td data-i18n="about.location.hqAddr">인천광역시 서구 보도진로73번길 10 (가좌동)</td>
+                  </tr>
+                  <tr>
+                    <th data-i18n="about.location.f2">제2공장</th>
+                    <td data-i18n="about.location.f2Addr">인천광역시 서구 백범로810번길 27-1</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--gray">
+      <div class="container">
+        <div style="max-width:920px;" class="reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title" data-i18n="contactpage.faq.title">자주 묻는 질문 (FAQ)</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+                <span>AIREKA 드론 외벽 검사는 어떤 건물에 적용할 수 있나요?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-panel-1" class="faq-panel">
+                아파트 등 공동주택을 비롯해 고층 건축물의 외벽 균열 및 누수 위험 요소를 점검할 때 활용됩니다. 드론 촬영과 AI 분석, 3D 모델링을 통해 동·층·세대별 상태를 객관적으로 확인할 수 있습니다.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>드론 촬영 시 세대 사생활 침해 우려는 없나요?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-panel-2" class="faq-panel">
+                AIREKA에는 프라이버시 보존형 AI 기술이 적용되어 있어 창문 등 사생활 노출 우려 영역을 자동으로 인식해 가림 처리합니다.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>루프가드와 월터가드는 일반 도장·방수와 어떤 차이가 있나요?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-panel-3" class="faq-panel">
+                루프가드는 노후 옥상의 5대 하자 문제를 해결하기 위한 고탄성 복합 방수 공법이며, 월터가드는 단순 미관 개선이 아닌 구조적 방수 성능을 갖춘 외벽 보수·방수 시스템입니다.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partner" class="section partner-section">
+      <div class="container">
+        <div class="partner-header reveal">
+          <div class="partner-header__copy">
+            <span class="eyebrow eyebrow--red" data-i18n="footer.support.4">협력업체 안내</span>
+            <h2 class="section-title" data-i18n="contactpage.partner.title">전국 92개 공식 협력업체 안내</h2>
+            <p class="section-desc" data-i18n="contactpage.partner.desc">전국 각 지역에서 펜테크 특허 공법을 책임 시공하는 공식 협력사 네트워크입니다. 협력사 아이콘을 클릭하거나 아래 검색창에서 지역·업체명·연락처로 빠르게 조회하실 수 있습니다.</p>
+          </div>
+          <div class="partner-header__stat">
+            <span class="partner-stat-num tabular-nums">92</span>
+            <span class="partner-stat-label">전국 공식 협력사</span>
+          </div>
+        </div>
+
+        <div class="partner-marquee-shell reveal" aria-label="펜테크 공식 협력업체 목록">
+          <div id="partner-marquee" class="partner-marquee"></div>
+        </div>
+
+        <div class="partner-directory-panel reveal">
+          <div class="partner-toolbar">
+            <div class="partner-search-box">
+              <svg class="partner-search-box__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"></circle>
+                <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+              </svg>
+              <input
+                type="search"
+                id="partner-search-input"
+                class="partner-search-input"
+                aria-label="협력업체 검색"
+                placeholder="협력사명, 지역, 주소 또는 연락처를 검색하세요 (예: 서울, 국제특수건설, 송파구)"
+                autocomplete="off"
+              />
+            </div>
+            <p id="partner-count-text" class="partner-count-text tabular-nums">총 92개 공식 협력사 중 92개 표시</p>
+          </div>
+
+          <div class="partner-table-wrap">
+            <table class="partner-table">
+              <thead>
+                <tr>
+                  <th scope="col" class="partner-table__col-no">번호</th>
+                  <th scope="col" class="partner-table__col-region">지역</th>
+                  <th scope="col" class="partner-table__col-name">협력사명</th>
+                  <th scope="col" class="partner-table__col-phone">연락처</th>
+                  <th scope="col" class="partner-table__col-addr">주소</th>
+                </tr>
+              </thead>
+              <tbody id="partner-table-body"></tbody>
+            </table>
+            <div id="partner-empty-state" class="partner-empty-state" hidden>
+              검색 조건에 일치하는 협력업체가 없습니다. 다른 지역이나 검색어로 다시 시도해 주세요.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <nav class="sitemap-grid" aria-label="전체 사이트맵">
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.about">회사소개</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="about.html#overview" class="sitemap-col__link" data-i18n="footer.about.1">기업소개</a></li>
+            <li><a href="about.html#history" class="sitemap-col__link" data-i18n="footer.about.2">기업 연혁</a></li>
+            <li><a href="about.html#vision" class="sitemap-col__link" data-i18n="footer.about.3">기업 비전</a></li>
+            <li><a href="about.html#patents" class="sitemap-col__link" data-i18n="footer.about.4">특허 및 인증</a></li>
+            <li><a href="about.html#location" class="sitemap-col__link" data-i18n="footer.about.5">오시는 길</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.tech">기술공법</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="technology.html#roof" class="sitemap-col__link" data-i18n="footer.tech.1">지붕 방수</a></li>
+            <li><a href="technology.html#wall" class="sitemap-col__link" data-i18n="footer.tech.2">외벽 보수</a></li>
+            <li><a href="technology.html#floor" class="sitemap-col__link" data-i18n="footer.tech.3">바닥 시공</a></li>
+            <li><a href="technology.html#roof-guard" class="sitemap-col__link" data-i18n="footer.tech.4">루프가드</a></li>
+            <li><a href="technology.html#wallter-guard" class="sitemap-col__link" data-i18n="footer.tech.5">월터가드</a></li>
+            <li><a href="technology.html#pentagard" class="sitemap-col__link" data-i18n="footer.tech.6">펜터가드</a></li>
+            <li><a href="technology.html#road-guard" class="sitemap-col__link" data-i18n="footer.tech.7">로드가드</a></li>
+            <li><a href="technology.html#polyurea" class="sitemap-col__link" data-i18n="footer.tech.8">폴리우레아</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.projects">시공사례</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="projects.html?category=all" class="sitemap-col__link" data-i18n="footer.projects.1">전체 시공사례</a></li>
+            <li><a href="projects.html?category=roof" class="sitemap-col__link" data-i18n="footer.projects.2">지붕 시공사례</a></li>
+            <li><a href="projects.html?category=wall" class="sitemap-col__link" data-i18n="footer.projects.3">외벽 시공사례</a></li>
+            <li><a href="projects.html?category=floor" class="sitemap-col__link" data-i18n="footer.projects.4">바닥 시공사례</a></li>
+            <li><a href="projects.html#comparison" class="sitemap-col__link" data-i18n="footer.projects.5">시공 전후 비교</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.aireka">AIREKA</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="aireka.html#intro" class="sitemap-col__link" data-i18n="footer.aireka.1">AIREKA 소개</a></li>
+            <li><a href="aireka.html#drone" class="sitemap-col__link" data-i18n="footer.aireka.2">드론 검사 기술</a></li>
+            <li><a href="aireka.html#ai-inspection" class="sitemap-col__link" data-i18n="footer.aireka.3">AI 외벽 균열 검사</a></li>
+            <li><a href="aireka.html#video" class="sitemap-col__link" data-i18n="footer.aireka.4">관련 공식 영상</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.support">고객지원</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="contact.html#quote" class="sitemap-col__link" data-i18n="footer.support.1">견적 문의</a></li>
+            <li><a href="contact.html#consultation" class="sitemap-col__link" data-i18n="footer.support.2">상담 문의</a></li>
+            <li><a href="contact.html#faq" class="sitemap-col__link" data-i18n="footer.support.3">자주 묻는 질문</a></li>
+            <li><a href="contact.html#partner" class="sitemap-col__link" data-i18n="footer.support.4">협력업체 안내</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sitemap-col__title" data-i18n="footer.col.media">미디어</h3>
+          <ul class="sitemap-col__list">
+            <li><a href="news.html#press-news" class="sitemap-col__link" data-i18n="footer.media.1">기업 소식</a></li>
+            <li><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener noreferrer" class="sitemap-col__link" data-i18n="footer.media.blog">네이버 블로그</a></li>
+            <li><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener noreferrer" class="sitemap-col__link" data-i18n="footer.media.2">옥상남TV</a></li>
+            <li><a href="aireka.html#video" class="sitemap-col__link" data-i18n="footer.media.3">공식 영상</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <div class="footer-info">
+          <div class="footer-logo"><img src="assets/logos/pentech-logo-color.webp" alt="주식회사 펜테크 PENTECH" /></div>
+          <p class="footer-info__strong" data-i18n="footer.company.name">주식회사 펜테크 (PENTECH Co., Ltd.)</p>
+          <p data-i18n="footer.company.hq">본사 및 기업부설연구소: 인천광역시 서구 보도진로73번길 10 (가좌동)</p>
+          <p data-i18n="footer.company.factory">제2공장: 인천광역시 서구 백범로810번길 27-1</p>
+          <p data-i18n="footer.company.tel">대표 고객문의: 1599-7041 | 공식 홈페이지: https://pentech.kr</p>
+          <p style="margin-top:8px; font-size:0.8125rem; color:#888888;" data-i18n="footer.copy">© PENTECH Co., Ltd. 본 페이지는 펜테크 공식 자료를 바탕으로 제작된 기업 홈페이지 리디자인 프로젝트입니다.</p>
+        </div>
+        <a href="contact.html#quote" class="btn btn--primary" data-i18n="btn.quote">견적 문의하기</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" data-i18n-aria="btn.top" aria-label="상단으로 이동">↑</button>
+</body>
+</html>
